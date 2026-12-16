@@ -11,6 +11,6 @@ My learning journey in cybersecurity.
 - **Field:** Cybersecurity & Information Security
 - **### Cybersecurity Certificate – OpenLearn
 
-[Open Certificate](./OpenLearn-Cybersecurity-Certificate.pdf)
+[Open Certificate](./CYBER_B1_statement.pdf)
 - **Certificate PDF:** [View / Download Certificate](https://www.open.edu/openlearn/mod/resource/view.php?id=48262)
 
